@@ -1,0 +1,18 @@
+{
+  "exclude_dirs": [
+    "__pycache__",
+    "node_modules",
+    ".git",
+    ".doge",
+    "dist",
+    "build",
+    ".venv",
+    "venv",
+    ".idea",
+    ".vscode",
+    "coverage",
+    ".pytest_cache",
+    ".mypy_cache"
+  ],
+  "description": "类型查询工具的配置文件。exclude_dirs 列出搜索时自动跳过的目录。"
+}

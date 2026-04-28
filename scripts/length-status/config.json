@@ -1,0 +1,19 @@
+{
+  "exclude_dirs": [
+    "__pycache__",
+    "node_modules",
+    ".git",
+    ".doge",
+    "dist",
+    "build",
+    ".venv",
+    "venv",
+    ".idea",
+    ".vscode",
+    "coverage",
+    ".pytest_cache",
+    ".mypy_cache"
+  ],
+  "threshold": 200,
+  "description": "代码长度状态工具的配置文件。exclude_dirs 列出检查时跳过的目录，threshold 为行数阈值。"
+}
